@@ -1,0 +1,18 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="PeerMC-Server1:jar">
+    <output-path>$PROJECT_DIR$/../../../../MinecraftServers/SpigotVersions/PureServers/1.12.2 - Spiegelserver PeerMC/plugins</output-path>
+    <root id="archive" name="PeerMC.jar">
+      <element id="module-output" name="PeerMC" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../../../../MinecraftServers/SpigotVersions/1.12.2/spigot-1.12.2.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/gson-2.11.0.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/zt-zip-1.17.jar" path-in-jar="/" />
+      <element id="file-copy" path="$PROJECT_DIR$/plugin.yml" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/lib/httpclient5-5.4-alpha2.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/lib/httpcore5-5.3-alpha2.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/lib/httpcore5-h2-5.3-alpha2.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/lib/slf4j-api-1.7.36.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/junit/junit/4.12/junit-4.12.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../../../../MinecraftServers/SpigotVersions/PureServers/1.12.2 - Spiegelserver PeerMC/plugins/ProtocolLib.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

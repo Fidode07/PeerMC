@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ProtocolLib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../../MinecraftServers/SpigotVersions/PureServers/1.12.2 - Spiegelserver PeerMC/plugins/ProtocolLib.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

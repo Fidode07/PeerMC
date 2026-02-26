@@ -1,0 +1,16 @@
+name: PeerMC
+version: '${project.version}'
+main: de.fido.peermc.PeerMC
+description: This plugins allows you to play minecraft with your friends without a server. But 24/7 and no lags.
+depend: [ ProtocolLib ]
+
+commands:
+  sync:
+    description: Syncs the world with the server or later google drive
+    usage: /sync
+    permission: peermc.sync
+
+  peers:
+    description: Shows all peers (or mirrors to be exact)
+    usage: /peers
+    permission: peermc.peers
